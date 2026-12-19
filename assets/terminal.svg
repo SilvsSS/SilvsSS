@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="429" viewBox="0 0 660 429" role="img" aria-label="php artisan about: Guilherme Silveira da Silva, Full Stack PHP Developer, Santa Catarina, Brasil">
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="407" viewBox="0 0 660 407" role="img" aria-label="php artisan about: Guilherme Silveira da Silva, Full Stack PHP Developer, Santa Catarina, Brasil">
 <style>
 .t{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre;fill:#cdd6f4}
 .p{fill:#f38ba8} .c{fill:#cdd6f4} .h{fill:#a6e3a1;font-weight:700} .k{fill:#cdd6f4}
@@ -11,7 +11,7 @@
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.o,.type,.cur{animation:none}.type{transform:translateX(297px)}}
 </style>
-<rect width="660" height="429" rx="12" fill="#1e1e2e"/>
+<rect width="660" height="407" rx="12" fill="#1e1e2e"/>
 <rect width="660" height="36" rx="12" fill="#181825"/><rect y="24" width="660" height="12" fill="#181825"/>
 <circle cx="22" cy="18" r="6" fill="#f38ba8"/><circle cx="42" cy="18" r="6" fill="#f9e2af"/><circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
 <text x="330" y="22" text-anchor="middle" class="t ttl">guilherme@silvsss: ~</text>
@@ -24,11 +24,10 @@
 <text x="46" y="199" class="t o" style="animation-delay:2.36s"><tspan class="h">Stack</tspan> <tspan class="d">................................................................</tspan></text>
 <text x="46" y="221" class="t o" style="animation-delay:2.45s"><tspan class="k">Backend</tspan> <tspan class="d">.............................</tspan> <tspan class="v">PHP 8 · Laravel · Eloquent · SQL</tspan></text>
 <text x="46" y="243" class="t o" style="animation-delay:2.54s"><tspan class="k">Frontend</tspan> <tspan class="d">.................</tspan> <tspan class="v">Livewire · Tailwind CSS · Vite · JavaScript</tspan></text>
-<text x="46" y="265" class="t o" style="animation-delay:2.63s"><tspan class="k">Data</tspan> <tspan class="d">..........................................</tspan> <tspan class="v">Power BI · Excel · VBA</tspan></text>
-<text x="46" y="287" class="t o" style="animation-delay:2.72s"><tspan class="k">Tooling</tspan> <tspan class="d">................................</tspan> <tspan class="v">Git · GitHub · Composer · npm</tspan></text>
-<text x="46" y="320" class="t o" style="animation-delay:2.81s"><tspan class="h">Status</tspan> <tspan class="d">...............................................................</tspan></text>
-<text x="46" y="342" class="t o" style="animation-delay:2.90s"><tspan class="k">Availability</tspan> <tspan class="d">...................................</tspan> <tspan class="ok">OPEN TO OPPORTUNITIES</tspan></text>
-<text x="46" y="364" class="t o" style="animation-delay:2.99s"><tspan class="k">LinkedIn</tspan> <tspan class="d">.............................</tspan> <tspan class="v">in/guilherme-silveira-342734168</tspan></text>
-<text x="28" y="397" class="t o" style="animation-delay:3.08s"><tspan class="p">$</tspan></text>
-<g class="o" style="animation-delay:3.08s"><rect x="46" y="383" width="9" height="17" fill="#cdd6f4" class="cur"/></g>
+<text x="46" y="265" class="t o" style="animation-delay:2.63s"><tspan class="k">Tooling</tspan> <tspan class="d">................................</tspan> <tspan class="v">Git · GitHub · Composer · npm</tspan></text>
+<text x="46" y="298" class="t o" style="animation-delay:2.72s"><tspan class="h">Status</tspan> <tspan class="d">...............................................................</tspan></text>
+<text x="46" y="320" class="t o" style="animation-delay:2.81s"><tspan class="k">Availability</tspan> <tspan class="d">...................................</tspan> <tspan class="ok">OPEN TO OPPORTUNITIES</tspan></text>
+<text x="46" y="342" class="t o" style="animation-delay:2.90s"><tspan class="k">LinkedIn</tspan> <tspan class="d">.............................</tspan> <tspan class="v">in/guilherme-silveira-342734168</tspan></text>
+<text x="28" y="375" class="t o" style="animation-delay:2.99s"><tspan class="p">$</tspan></text>
+<g class="o" style="animation-delay:2.99s"><rect x="46" y="361" width="9" height="17" fill="#cdd6f4" class="cur"/></g>
 </svg>
