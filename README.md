@@ -1,48 +1,47 @@
-<h1 align="center">Guilherme Silveira da Silva</h1>
-<p align="center"><b>Desenvolvedor Full Stack PHP · Laravel</b><br>Santa Catarina, Brasil</p>
+# Guilherme Silveira da Silva
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/guilherme-silveira-342734168/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+Desenvolvedor Full Stack PHP, construindo aplicações web com Laravel.
 
----
+Desenvolvo sistemas web completos, do esquema do banco de dados à interface: áreas públicas, painéis administrativos, autenticação e as regras de negócio que ligam tudo. Gosto de pegar um requisito ainda solto, transformar em algo que funciona e entregar em ciclos curtos. Também uso SQL e Power BI para transformar dados em informação para decisão.
 
-### 🇧🇷 Sobre mim
+## Principais habilidades
 
-Desenvolvo aplicações web com **Laravel**, do banco de dados à interface. Gosto de entregar sistemas simples de usar, com painel administrativo, autenticação e regras de negócio bem resolvidas. Também trabalho com **SQL** e **Power BI** para transformar dados em decisão.
+- Backend em PHP 8 com Laravel: Eloquent, migrations, Form Requests, middleware e autenticação;
+- Interfaces reativas com Livewire e Tailwind CSS, empacotadas com Vite;
+- Modelagem de banco relacional e consultas SQL;
+- Dashboards em Power BI e automação de planilhas com Excel e VBA;
+- Versionamento com Git e GitHub.
 
-### 🇺🇸 About me
+## Projetos
 
-Full stack web developer focused on **PHP / Laravel**. I build complete applications, from database schema to UI, including admin panels, authentication and business rules. I also work with **SQL** and **Power BI** for data analysis.
+- [**vendas_internas**](https://github.com/SilvsSS/vendas_internas): catálogo de equipamentos com busca e filtro por categoria, formulário de intenção de compra e painel admin com fluxo de status. Laravel 13, Livewire 4, Tailwind 4;
+- [**desafio_mika**](https://github.com/SilvsSS/desafio_mika): CRUD de empreendimentos imobiliários com validação, upload de logotipo e miniatura gerada no servidor. Laravel 13, Tailwind 4;
+- [**Desafio_2_dados**](https://github.com/SilvsSS/Desafio_2_dados) e [**Desafio_1_dados**](https://github.com/SilvsSS/Desafio_1_dados): dashboard de marketing e previsão de resultados de e-commerce em Power BI.
 
----
+## Contato
 
-### 🛠️ Stack
+- LinkedIn: [Guilherme Silveira](https://www.linkedin.com/in/guilherme-silveira-342734168/)
+- Localização: Santa Catarina, Brasil
 
-![PHP](https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel_VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+<details>
+<summary>🇺🇸 English</summary>
 
----
+### About
 
-### 🚀 Projetos em destaque · Featured projects
+Full stack PHP developer building web applications with Laravel. I build complete web systems, from database schema to UI: public pages, admin panels, authentication and the business rules that tie them together. I like turning loose requirements into working software and shipping in short cycles. I also use SQL and Power BI to turn data into decisions.
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**vendas_internas**](https://github.com/SilvsSS/vendas_internas) | Catálogo de equipamentos com painel admin e funil de intenções de compra · *Equipment catalog with admin panel and purchase-intent pipeline* | Laravel 13, Livewire 4, Tailwind 4 |
-| [**desafio_mika**](https://github.com/SilvsSS/desafio_mika) | CRUD de empreendimentos imobiliários com upload de logotipo e geração de miniatura · *Real-estate projects CRUD with logo upload and thumbnails* | Laravel 13, Tailwind 4 |
-| [**Desafio_2_dados**](https://github.com/SilvsSS/Desafio_2_dados) | Dashboard de marketing em Power BI · *Marketing dashboard* | Power BI |
-| [**Desafio_1_dados**](https://github.com/SilvsSS/Desafio_1_dados) | Previsão de resultados de e-commerce · *E-commerce results forecast* | Power BI, Excel |
+### Core Skills
 
----
+- PHP 8 backends with Laravel: Eloquent, migrations, Form Requests, middleware and authentication;
+- Reactive interfaces with Livewire and Tailwind CSS, bundled with Vite;
+- Relational data modeling and SQL;
+- Power BI dashboards and spreadsheet automation with Excel and VBA;
+- Version control with Git and GitHub.
 
-<p align="center">📫 Aberto a oportunidades e conversas · Open to opportunities — <a href="https://www.linkedin.com/in/guilherme-silveira-342734168/">LinkedIn</a></p>
+### Projects
+
+- **vendas_internas**: equipment catalog with search, category filter, purchase-intent form and an admin panel with a status workflow;
+- **desafio_mika**: real-estate projects CRUD with validation, logo upload and server-side thumbnails;
+- **Desafio_1_dados / Desafio_2_dados**: Power BI dashboards for marketing and e-commerce forecasting.
+
+</details>
