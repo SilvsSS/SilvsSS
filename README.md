@@ -12,12 +12,6 @@ Desenvolvo sistemas web completos, do esquema do banco de dados à interface: á
 - Dashboards em Power BI e automação de planilhas com Excel e VBA;
 - Versionamento com Git e GitHub.
 
-## Projetos
-
-- [**vendas_internas**](https://github.com/SilvsSS/vendas_internas): catálogo de equipamentos com busca e filtro por categoria, formulário de intenção de compra e painel admin com fluxo de status. Laravel 13, Livewire 4, Tailwind 4;
-- [**desafio_mika**](https://github.com/SilvsSS/desafio_mika): CRUD de empreendimentos imobiliários com validação, upload de logotipo e miniatura gerada no servidor. Laravel 13, Tailwind 4;
-- [**Desafio_2_dados**](https://github.com/SilvsSS/Desafio_2_dados) e [**Desafio_1_dados**](https://github.com/SilvsSS/Desafio_1_dados): dashboard de marketing e previsão de resultados de e-commerce em Power BI.
-
 ## Contato
 
 - LinkedIn: [Guilherme Silveira](https://www.linkedin.com/in/guilherme-silveira-342734168/)
@@ -37,11 +31,5 @@ Full stack PHP developer building web applications with Laravel. I build complet
 - Relational data modeling and SQL;
 - Power BI dashboards and spreadsheet automation with Excel and VBA;
 - Version control with Git and GitHub.
-
-### Projects
-
-- **vendas_internas**: equipment catalog with search, category filter, purchase-intent form and an admin panel with a status workflow;
-- **desafio_mika**: real-estate projects CRUD with validation, logo upload and server-side thumbnails;
-- **Desafio_1_dados / Desafio_2_dados**: Power BI dashboards for marketing and e-commerce forecasting.
 
 </details>
