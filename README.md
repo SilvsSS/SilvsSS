@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" alt="php artisan about: Guilherme Silveira da Silva, Full Stack PHP Developer, Santa Catarina, Brasil. Stack: PHP 8, Laravel, Eloquent, SQL, Livewire, Tailwind CSS, Vite, JavaScript, Power BI, Excel, VBA." width="660">
+  <img src="assets/terminal.svg" alt="php artisan about: Guilherme Silveira da Silva, Full Stack PHP Developer, Santa Catarina, Brasil. Stack: PHP 8, Laravel, Eloquent, SQL, Livewire, Tailwind CSS, Vite, JavaScript." width="660">
 </p>
 
 <p align="center">
